@@ -1,9 +1,108 @@
 {
   "chunkIndex": 7,
   "startIndex": 350,
-  "endIndex": 379,
-  "count": 29,
+  "endIndex": 381,
+  "count": 31,
   "items": [
+    {
+      "shortName": "pretix",
+      "detailFile": "pretix__CNA-2024-0023.json",
+      "organizationName": "pretix GmbH",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Hosted Service",
+        "Open Source"
+      ],
+      "rank": 351,
+      "active_cna_count": 381,
+      "percentile": 8.1,
+      "total_cves": 19,
+      "recent_cves": 19,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 66.58,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 10.53,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All pretix GmbH products and open source projects, including pretix, official pretix plugins and apps, and Venueless.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://pretix.eu/about/en/security"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0023",
+      "country": "Germany",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://docs.pretix.eu/trust/security/disclosure/"
+        }
+      ]
+    },
+    {
+      "shortName": "WPScan",
+      "detailFile": "WPScan__CNA-2021-0002.json",
+      "organizationName": "WPScan",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 352,
+      "active_cna_count": 381,
+      "percentile": 7.9,
+      "total_cves": 2344,
+      "recent_cves": 2344,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 66.49,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 99.96,
+        "software_identification": 0.0,
+        "severity_and_impact": 9.94,
+        "patchinfo": 0.04
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "WordPress core, plugins, and themes.",
+      "advisories": [
+        {
+          "label": "Word Press Advisories",
+          "url": "https://wpscan.com/wordpresses"
+        },
+        {
+          "label": "Word Press Plug In Advisories",
+          "url": "https://wpscan.com/plugins"
+        },
+        {
+          "label": "Word Press Theme Advisories",
+          "url": "https://wpscan.com/themes"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0002",
+      "country": "France",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://wpscan.com/vulnerability-disclosure-policy"
+        }
+      ]
+    },
     {
       "shortName": "hikvision",
       "detailFile": "hikvision__CNA-2018-0002.json",
@@ -12,9 +111,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 351,
-      "active_cna_count": 379,
-      "percentile": 7.7,
+      "rank": 353,
+      "active_cna_count": 381,
+      "percentile": 7.6,
       "total_cves": 11,
       "recent_cves": 11,
       "is_active": true,
@@ -49,51 +148,6 @@
       ]
     },
     {
-      "shortName": "Linux",
-      "detailFile": "Linux__CNA-2024-0016.json",
-      "organizationName": "kernel.org",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 352,
-      "active_cna_count": 379,
-      "percentile": 7.4,
-      "total_cves": 7991,
-      "recent_cves": 7991,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.47,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 0.0,
-        "software_identification": 100.0,
-        "severity_and_impact": 36.45,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Any vulnerabilities in the Linux kernel as listed on kernel.org, excluding end-of-life (EOL) versions.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://lore.kernel.org/linux-cve-announce/"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0016",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.kernel.org/doc/html/latest/process/security-bugs.html"
-        }
-      ]
-    },
-    {
       "shortName": "CSA",
       "detailFile": "CSA__CNA-2024-0071.json",
       "organizationName": "Cyber Security Agency of Singapore",
@@ -101,9 +155,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 353,
-      "active_cna_count": 379,
-      "percentile": 7.1,
+      "rank": 354,
+      "active_cna_count": 381,
+      "percentile": 7.3,
       "total_cves": 62,
       "recent_cves": 62,
       "is_active": true,
@@ -138,115 +192,26 @@
       ]
     },
     {
-      "shortName": "Arm",
-      "detailFile": "Arm__CNA-2023-0036.json",
-      "organizationName": "Arm Limited",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source",
-        "Vendor"
-      ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 14,
-      "recent_cves": 14,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Arm-branded products and technologies and Arm-managed open source projects.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://developer.arm.com/Arm%20Security%20Center"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0036",
-      "country": "UK",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://developer.arm.com/documentation/102850/0100"
-        }
-      ]
-    },
-    {
-      "shortName": "Ciena",
-      "detailFile": "Ciena__CNA-2023-0080.json",
-      "organizationName": "Ciena Corporation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 4,
-      "recent_cves": 4,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Ciena and Blue Planet branded products and technologies only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.ciena.com/product-security"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0080",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.ciena.com/__data/assets/pdf_file/0026/128933/Notice-of-Vulnerability-Disclosure-Policy-VDP.pdf"
-        }
-      ]
-    },
-    {
-      "shortName": "samsungsemiconductor",
-      "detailFile": "samsungsemiconductor__CNA-2026-0081.json",
-      "organizationName": "Samsung Semiconductor",
+      "shortName": "Linux",
+      "detailFile": "Linux__CNA-2024-0016.json",
+      "organizationName": "kernel.org",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor",
         "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 35,
-      "recent_cves": 35,
+      "rank": 355,
+      "active_cna_count": 381,
+      "percentile": 7.1,
+      "total_cves": 8583,
+      "recent_cves": 8583,
       "is_active": true,
       "scores": {
-        "overall_average_score": 65.0,
+        "overall_average_score": 65.21,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
+        "root_cause_analysis": 0.0,
+        "software_identification": 100.0,
+        "severity_and_impact": 34.72,
         "patchinfo": 0.0
       },
       "trend": {
@@ -254,20 +219,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Samsung Semiconductor products only including S.LSI Exynos and Memory products.",
+      "scope": "Any vulnerabilities in the Linux kernel as listed on kernel.org, excluding end-of-life (EOL) versions.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/"
+          "url": "https://lore.kernel.org/linux-cve-announce/"
         }
       ],
-      "officialCnaID": "CNA-2026-0081",
-      "country": "South Korea",
+      "officialCnaID": "CNA-2024-0016",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://semiconductor.samsung.com/support/quality-support/disclosure-policy/"
+          "url": "https://www.kernel.org/doc/html/latest/process/security-bugs.html"
         }
       ]
     },
@@ -279,9 +244,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 51,
       "recent_cves": 51,
       "is_active": true,
@@ -316,18 +281,19 @@
       ]
     },
     {
-      "shortName": "TECNOMobile",
-      "detailFile": "TECNOMobile__CNA-2024-0020.json",
-      "organizationName": "TECNO Mobile Limited",
+      "shortName": "imaginationtech",
+      "detailFile": "imaginationtech__CNA-2024-0051.json",
+      "organizationName": "Imagination Technologies",
       "cnaType": "Vendor",
       "cnaTypes": [
-        "Vendor"
+        "Vendor",
+        "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 1,
-      "recent_cves": 1,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 38,
+      "recent_cves": 38,
       "is_active": true,
       "scores": {
         "overall_average_score": 65.0,
@@ -342,20 +308,108 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in TECNO products and services only.",
+      "scope": "Imagination Technologies branded products and technologies and Imagination Technologies (IMG) managed open source projects.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://security.tecno.com/SRC/blog"
+          "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
         }
       ],
-      "officialCnaID": "CNA-2024-0020",
-      "country": "China",
+      "officialCnaID": "CNA-2024-0051",
+      "country": "UK",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://security.tecno.com"
+          "url": "https://www.imaginationtech.com/product-security-policy/"
+        }
+      ]
+    },
+    {
+      "shortName": "sonicwall",
+      "detailFile": "sonicwall__CNA-2018-0004.json",
+      "organizationName": "SonicWall, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 34,
+      "recent_cves": 34,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "SonicWall issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://psirt.global.sonicwall.com/vuln-list"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0004",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://psirt.global.sonicwall.com/vuln-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "MediaTek",
+      "detailFile": "MediaTek__CNA-2021-0043.json",
+      "organizationName": "MediaTek, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 146,
+      "recent_cves": 146,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "MediaTek product issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.mediatek.com/product-security-bulletin"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0043",
+      "country": "Taiwan",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "English",
+          "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
         }
       ]
     },
@@ -367,9 +421,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 25,
       "recent_cves": 25,
       "is_active": true,
@@ -411,9 +465,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 2,
       "recent_cves": 2,
       "is_active": true,
@@ -448,94 +502,6 @@
       ]
     },
     {
-      "shortName": "certcc",
-      "detailFile": "certcc__CNA-2005-0002.json",
-      "organizationName": "CERT/CC",
-      "cnaType": "CERT",
-      "cnaTypes": [
-        "CERT"
-      ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 183,
-      "recent_cves": 183,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerability assignment related to its vulnerability coordination role.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.kb.cert.org/vuls/bypublished/desc/"
-        }
-      ],
-      "officialCnaID": "CNA-2005-0002",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://certcc.github.io/CERT-Guide-to-CVD/tutorials/coord_certcc/"
-        }
-      ]
-    },
-    {
-      "shortName": "sonicwall",
-      "detailFile": "sonicwall__CNA-2018-0004.json",
-      "organizationName": "SonicWall, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 34,
-      "recent_cves": 34,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "SonicWall issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://psirt.global.sonicwall.com/vuln-list"
-        }
-      ],
-      "officialCnaID": "CNA-2018-0004",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://psirt.global.sonicwall.com/vuln-policy"
-        }
-      ]
-    },
-    {
       "shortName": "Go",
       "detailFile": "Go__CNA-2022-0008.json",
       "organizationName": "Go Project",
@@ -544,9 +510,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 51,
       "recent_cves": 51,
       "is_active": true,
@@ -581,6 +547,95 @@
       ]
     },
     {
+      "shortName": "Arm",
+      "detailFile": "Arm__CNA-2023-0036.json",
+      "organizationName": "Arm Limited",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source",
+        "Vendor"
+      ],
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 14,
+      "recent_cves": 14,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Arm-branded products and technologies and Arm-managed open source projects.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://developer.arm.com/Arm%20Security%20Center"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0036",
+      "country": "UK",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://developer.arm.com/documentation/102850/0100"
+        }
+      ]
+    },
+    {
+      "shortName": "TECNOMobile",
+      "detailFile": "TECNOMobile__CNA-2024-0020.json",
+      "organizationName": "TECNO Mobile Limited",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 1,
+      "recent_cves": 1,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in TECNO products and services only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.tecno.com/SRC/blog"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0020",
+      "country": "China",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://security.tecno.com"
+        }
+      ]
+    },
+    {
       "shortName": "freebsd",
       "detailFile": "freebsd__CNA-2005-0004.json",
       "organizationName": "FreeBSD",
@@ -589,9 +644,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 54,
       "recent_cves": 54,
       "is_active": true,
@@ -633,9 +688,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
       "total_cves": 1,
       "recent_cves": 1,
       "is_active": true,
@@ -670,19 +725,63 @@
       ]
     },
     {
-      "shortName": "imaginationtech",
-      "detailFile": "imaginationtech__CNA-2024-0051.json",
-      "organizationName": "Imagination Technologies",
+      "shortName": "certcc",
+      "detailFile": "certcc__CNA-2005-0002.json",
+      "organizationName": "CERT/CC",
+      "cnaType": "CERT",
+      "cnaTypes": [
+        "CERT"
+      ],
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 176,
+      "recent_cves": 176,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerability assignment related to its vulnerability coordination role.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.kb.cert.org/vuls/bypublished/desc/"
+        }
+      ],
+      "officialCnaID": "CNA-2005-0002",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://certcc.github.io/CERT-Guide-to-CVD/tutorials/coord_certcc/"
+        }
+      ]
+    },
+    {
+      "shortName": "samsungsemiconductor",
+      "detailFile": "samsungsemiconductor__CNA-2026-0081.json",
+      "organizationName": "Samsung Semiconductor",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor",
         "Open Source"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 38,
-      "recent_cves": 38,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 35,
+      "recent_cves": 35,
       "is_active": true,
       "scores": {
         "overall_average_score": 65.0,
@@ -697,36 +796,36 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Imagination Technologies branded products and technologies and Imagination Technologies (IMG) managed open source projects.",
+      "scope": "Samsung Semiconductor products only including S.LSI Exynos and Memory products.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
+          "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/"
         }
       ],
-      "officialCnaID": "CNA-2024-0051",
-      "country": "UK",
+      "officialCnaID": "CNA-2026-0081",
+      "country": "South Korea",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.imaginationtech.com/product-security-policy/"
+          "url": "https://semiconductor.samsung.com/support/quality-support/disclosure-policy/"
         }
       ]
     },
     {
-      "shortName": "MediaTek",
-      "detailFile": "MediaTek__CNA-2021-0043.json",
-      "organizationName": "MediaTek, Inc.",
+      "shortName": "Ciena",
+      "detailFile": "Ciena__CNA-2023-0080.json",
+      "organizationName": "Ciena Corporation",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 354,
-      "active_cna_count": 379,
-      "percentile": 6.9,
-      "total_cves": 146,
-      "recent_cves": 146,
+      "rank": 356,
+      "active_cna_count": 381,
+      "percentile": 6.8,
+      "total_cves": 4,
+      "recent_cves": 4,
       "is_active": true,
       "scores": {
         "overall_average_score": 65.0,
@@ -741,20 +840,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "MediaTek product issues only.",
+      "scope": "Ciena and Blue Planet branded products and technologies only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.mediatek.com/product-security-bulletin"
+          "url": "https://www.ciena.com/product-security"
         }
       ],
-      "officialCnaID": "CNA-2021-0043",
-      "country": "Taiwan",
+      "officialCnaID": "CNA-2023-0080",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
-          "language": "English",
-          "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
+          "language": "",
+          "url": "https://www.ciena.com/__data/assets/pdf_file/0026/128933/Notice-of-Vulnerability-Disclosure-Policy-VDP.pdf"
         }
       ]
     },
@@ -767,9 +866,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 368,
-      "active_cna_count": 379,
-      "percentile": 3.2,
+      "rank": 370,
+      "active_cna_count": 381,
+      "percentile": 3.1,
       "total_cves": 319,
       "recent_cves": 319,
       "is_active": true,
@@ -812,8 +911,8 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 369,
-      "active_cna_count": 379,
+      "rank": 371,
+      "active_cna_count": 381,
       "percentile": 2.9,
       "total_cves": 88,
       "recent_cves": 88,
@@ -858,8 +957,8 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 370,
-      "active_cna_count": 379,
+      "rank": 372,
+      "active_cna_count": 381,
       "percentile": 2.6,
       "total_cves": 3555,
       "recent_cves": 3555,
@@ -902,19 +1001,19 @@
       "cnaTypes": [
         "Unknown"
       ],
-      "rank": 371,
-      "active_cna_count": 379,
+      "rank": 373,
+      "active_cna_count": 381,
       "percentile": 2.4,
-      "total_cves": 1961,
-      "recent_cves": 1961,
+      "total_cves": 1931,
+      "recent_cves": 1931,
       "is_active": true,
       "scores": {
-        "overall_average_score": 60.09,
+        "overall_average_score": 60.26,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 25.6,
-        "software_identification": 17.29,
-        "severity_and_impact": 28.35,
-        "patchinfo": 2.65
+        "root_cause_analysis": 26.0,
+        "software_identification": 17.66,
+        "severity_and_impact": 28.79,
+        "patchinfo": 2.74
       },
       "trend": {
         "direction": "steady",
@@ -947,18 +1046,18 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 372,
-      "active_cna_count": 379,
+      "rank": 374,
+      "active_cna_count": 381,
       "percentile": 2.1,
-      "total_cves": 46,
-      "recent_cves": 46,
+      "total_cves": 49,
+      "recent_cves": 49,
       "is_active": true,
       "scores": {
-        "overall_average_score": 57.17,
+        "overall_average_score": 56.73,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 23.91,
+        "root_cause_analysis": 22.45,
         "software_identification": 0.0,
-        "severity_and_impact": 23.91,
+        "severity_and_impact": 22.45,
         "patchinfo": 0.0
       },
       "trend": {
@@ -992,8 +1091,8 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 373,
-      "active_cna_count": 379,
+      "rank": 375,
+      "active_cna_count": 381,
       "percentile": 1.8,
       "total_cves": 5,
       "recent_cves": 5,
@@ -1038,8 +1137,8 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 374,
-      "active_cna_count": 379,
+      "rank": 376,
+      "active_cna_count": 381,
       "percentile": 1.6,
       "total_cves": 359,
       "recent_cves": 359,
@@ -1082,8 +1181,8 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 375,
-      "active_cna_count": 379,
+      "rank": 377,
+      "active_cna_count": 381,
       "percentile": 1.3,
       "total_cves": 354,
       "recent_cves": 354,
@@ -1127,50 +1226,6 @@
       ]
     },
     {
-      "shortName": "apple",
-      "detailFile": "apple__CNA-2009-0002.json",
-      "organizationName": "Apple Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 376,
-      "active_cna_count": 379,
-      "percentile": 1.1,
-      "total_cves": 910,
-      "recent_cves": 910,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 50.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 0.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Apple issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://support.apple.com/en-us/HT201222"
-        }
-      ],
-      "officialCnaID": "CNA-2009-0002",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://support.apple.com/en-us/HT201220"
-        }
-      ]
-    },
-    {
       "shortName": "Nokia",
       "detailFile": "Nokia__CNA-2023-0055.json",
       "organizationName": "Nokia",
@@ -1178,9 +1233,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 376,
-      "active_cna_count": 379,
-      "percentile": 1.1,
+      "rank": 378,
+      "active_cna_count": 381,
+      "percentile": 1.0,
       "total_cves": 16,
       "recent_cves": 16,
       "is_active": true,
@@ -1215,18 +1270,18 @@
       ]
     },
     {
-      "shortName": "jenkins",
-      "detailFile": "jenkins__CNA-2018-0015.json",
-      "organizationName": "Jenkins Project",
-      "cnaType": "Open Source",
+      "shortName": "apple",
+      "detailFile": "apple__CNA-2009-0002.json",
+      "organizationName": "Apple Inc.",
+      "cnaType": "Vendor",
       "cnaTypes": [
-        "Open Source"
+        "Vendor"
       ],
-      "rank": 376,
-      "active_cna_count": 379,
-      "percentile": 1.1,
-      "total_cves": 148,
-      "recent_cves": 148,
+      "rank": 378,
+      "active_cna_count": 381,
+      "percentile": 1.0,
+      "total_cves": 910,
+      "recent_cves": 910,
       "is_active": true,
       "scores": {
         "overall_average_score": 50.0,
@@ -1241,20 +1296,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Jenkins and Jenkins plugins distributed by the Jenkins Project (listed on <a href='https://plugins.jenkins.io/' target='_blank'>plugins.jenkins.io</a>) only.",
+      "scope": "Apple issues only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://jenkins.io/security/advisories/"
+          "url": "https://support.apple.com/en-us/HT201222"
         }
       ],
-      "officialCnaID": "CNA-2018-0015",
+      "officialCnaID": "CNA-2009-0002",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://jenkins.io/security/"
+          "url": "https://support.apple.com/en-us/HT201220"
         }
       ]
     },
@@ -1267,9 +1322,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 376,
-      "active_cna_count": 379,
-      "percentile": 1.1,
+      "rank": 378,
+      "active_cna_count": 381,
+      "percentile": 1.0,
       "total_cves": 867,
       "recent_cves": 867,
       "is_active": true,
@@ -1300,6 +1355,50 @@
           "label": "Policy",
           "language": "",
           "url": "https://www.mozilla.org/en-US/about/governance/policies/security-group/bugs/"
+        }
+      ]
+    },
+    {
+      "shortName": "jenkins",
+      "detailFile": "jenkins__CNA-2018-0015.json",
+      "organizationName": "Jenkins Project",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 378,
+      "active_cna_count": 381,
+      "percentile": 1.0,
+      "total_cves": 148,
+      "recent_cves": 148,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 50.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 0.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Jenkins and Jenkins plugins distributed by the Jenkins Project (listed on <a href='https://plugins.jenkins.io/' target='_blank'>plugins.jenkins.io</a>) only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://jenkins.io/security/advisories/"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0015",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://jenkins.io/security/"
         }
       ]
     }
