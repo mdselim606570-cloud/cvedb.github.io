@@ -5,9 +5,9 @@
   "count": 50,
   "items": [
     {
-      "shortName": "brocade",
-      "detailFile": "brocade__CNA-2016-0006.json",
-      "organizationName": "Brocade Communications Systems LLC, a Broadcom Company",
+      "shortName": "Foxit",
+      "detailFile": "Foxit__CNA-2025-0055.json",
+      "organizationName": "Foxit Software Incorporated",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
@@ -15,6 +15,50 @@
       "rank": 301,
       "active_cna_count": 381,
       "percentile": 21.3,
+      "total_cves": 73,
+      "recent_cves": 73,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 79.79,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 98.63,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Foxit issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.foxit.com/support/security.html"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0055",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.foxit.com/support/responsible-disclosure-policy.html"
+        }
+      ]
+    },
+    {
+      "shortName": "brocade",
+      "detailFile": "brocade__CNA-2016-0006.json",
+      "organizationName": "Brocade Communications Systems LLC, a Broadcom Company",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 302,
+      "active_cna_count": 381,
+      "percentile": 21.0,
       "total_cves": 68,
       "recent_cves": 68,
       "is_active": true,
@@ -57,9 +101,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 302,
+      "rank": 303,
       "active_cna_count": 381,
-      "percentile": 21.0,
+      "percentile": 20.7,
       "total_cves": 193,
       "recent_cves": 193,
       "is_active": true,
@@ -101,9 +145,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 303,
+      "rank": 304,
       "active_cna_count": 381,
-      "percentile": 20.7,
+      "percentile": 20.5,
       "total_cves": 95,
       "recent_cves": 95,
       "is_active": true,
@@ -145,9 +189,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 304,
+      "rank": 305,
       "active_cna_count": 381,
-      "percentile": 20.5,
+      "percentile": 20.2,
       "total_cves": 24,
       "recent_cves": 24,
       "is_active": true,
@@ -192,11 +236,11 @@
         "Researcher",
         "Vendor"
       ],
-      "rank": 305,
+      "rank": 306,
       "active_cna_count": 381,
-      "percentile": 20.2,
-      "total_cves": 577,
-      "recent_cves": 577,
+      "percentile": 19.9,
+      "total_cves": 576,
+      "recent_cves": 576,
       "is_active": true,
       "scores": {
         "overall_average_score": 79.45,
@@ -240,16 +284,16 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 306,
+      "rank": 307,
       "active_cna_count": 381,
-      "percentile": 19.9,
-      "total_cves": 190,
-      "recent_cves": 190,
+      "percentile": 19.7,
+      "total_cves": 183,
+      "recent_cves": 183,
       "is_active": true,
       "scores": {
-        "overall_average_score": 79.21,
+        "overall_average_score": 79.34,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 94.74,
+        "root_cause_analysis": 95.63,
         "software_identification": 0.0,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
@@ -284,9 +328,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 307,
+      "rank": 308,
       "active_cna_count": 381,
-      "percentile": 19.7,
+      "percentile": 19.4,
       "total_cves": 18,
       "recent_cves": 18,
       "is_active": true,
@@ -329,9 +373,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 308,
+      "rank": 309,
       "active_cna_count": 381,
-      "percentile": 19.4,
+      "percentile": 19.2,
       "total_cves": 16,
       "recent_cves": 16,
       "is_active": true,
@@ -362,53 +406,6 @@
           "label": "Policy",
           "language": "",
           "url": "https://www.txone.com/psirt/disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "Bugcrowd",
-      "detailFile": "Bugcrowd__CNA-2022-0033.json",
-      "organizationName": "Bugcrowd Inc.",
-      "cnaType": "Bug Bounty Provider",
-      "cnaTypes": [
-        "Bug Bounty Provider",
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 309,
-      "active_cna_count": 381,
-      "percentile": 19.2,
-      "total_cves": 5,
-      "recent_cves": 5,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 79.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 60.0,
-        "severity_and_impact": 40.0,
-        "patchinfo": 20.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities discovered by researchers in collaboration with Bugcrowd, with approval of Bugcrowd’s clients, and not in the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "language": "",
-          "url": "https://bugcrowd.com/crowdstream?filter=disclosures"
-        }
-      ],
-      "officialCnaID": "CNA-2022-0033",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://bugcrowd.com/bugcrowd"
         }
       ]
     },
@@ -810,51 +807,6 @@
       ]
     },
     {
-      "shortName": "eclipse",
-      "detailFile": "eclipse__CNA-2017-0008.json",
-      "organizationName": "Eclipse Foundation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 319,
-      "active_cna_count": 381,
-      "percentile": 16.5,
-      "total_cves": 255,
-      "recent_cves": 255,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 78.27,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 92.55,
-        "software_identification": 0.0,
-        "severity_and_impact": 93.33,
-        "patchinfo": 3.92
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All projects hosted by the Eclipse Foundation as listed at <a href='https://www.eclipse.org/projects/' target='_blank'>https://www.eclipse.org/projects/</a> and services provided by the Eclipse Foundation to support open source projects as listed at <a href='https://www.eclipsestatus.io/' target='_blank'>https://www.eclipsestatus.io/</a>.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.eclipse.org/security/known.php"
-        }
-      ],
-      "officialCnaID": "CNA-2017-0008",
-      "country": "Belgium",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.eclipse.org/security"
-        }
-      ]
-    },
-    {
       "shortName": "Joomla",
       "detailFile": "Joomla__CNA-2020-0036.json",
       "organizationName": "Joomla! Project",
@@ -863,18 +815,18 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 320,
+      "rank": 319,
       "active_cna_count": 381,
-      "percentile": 16.3,
-      "total_cves": 516,
-      "recent_cves": 516,
+      "percentile": 16.5,
+      "total_cves": 537,
+      "recent_cves": 537,
       "is_active": true,
       "scores": {
-        "overall_average_score": 78.23,
+        "overall_average_score": 78.3,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 99.22,
+        "root_cause_analysis": 99.26,
         "software_identification": 0.0,
-        "severity_and_impact": 88.95,
+        "severity_and_impact": 89.39,
         "patchinfo": 0.0
       },
       "trend": {
@@ -896,6 +848,51 @@
           "label": "Policy",
           "language": "",
           "url": "https://developer.joomla.org/security.html"
+        }
+      ]
+    },
+    {
+      "shortName": "eclipse",
+      "detailFile": "eclipse__CNA-2017-0008.json",
+      "organizationName": "Eclipse Foundation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 320,
+      "active_cna_count": 381,
+      "percentile": 16.3,
+      "total_cves": 257,
+      "recent_cves": 257,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 78.29,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 92.61,
+        "software_identification": 0.0,
+        "severity_and_impact": 93.39,
+        "patchinfo": 3.89
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All projects hosted by the Eclipse Foundation as listed at <a href='https://www.eclipse.org/projects/' target='_blank'>https://www.eclipse.org/projects/</a> and services provided by the Eclipse Foundation to support open source projects as listed at <a href='https://www.eclipsestatus.io/' target='_blank'>https://www.eclipsestatus.io/</a>.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.eclipse.org/security/known.php"
+        }
+      ],
+      "officialCnaID": "CNA-2017-0008",
+      "country": "Belgium",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.eclipse.org/security"
         }
       ]
     },
@@ -1129,9 +1126,9 @@
       ]
     },
     {
-      "shortName": "WindRiver",
-      "detailFile": "WindRiver__CNA-2024-0039.json",
-      "organizationName": "Wind River Systems Inc.",
+      "shortName": "tibco",
+      "detailFile": "tibco__CNA-2017-0001.json",
+      "organizationName": "TIBCO Software Inc.",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
@@ -1155,20 +1152,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "All Wind River branded products as found on <a href='https://windriver.com' target='_blank'>windriver.com</a> including vulnerabilities in natively developed or modified product incorporated components, and only product incorporated third-party components not in another CNA’s scope.",
+      "scope": "TIBCO issues only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.windriver.com/security/vulnerability-responses"
+          "url": "https://www.tibco.com/services/support/advisories"
         }
       ],
-      "officialCnaID": "CNA-2024-0039",
+      "officialCnaID": "CNA-2017-0001",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.windriver.com/psirt-policy"
+          "url": "https://www.tibco.com/security/vulnerability-disclosure-policy"
         }
       ]
     },
@@ -1217,9 +1214,9 @@
       ]
     },
     {
-      "shortName": "tibco",
-      "detailFile": "tibco__CNA-2017-0001.json",
-      "organizationName": "TIBCO Software Inc.",
+      "shortName": "WindRiver",
+      "detailFile": "WindRiver__CNA-2024-0039.json",
+      "organizationName": "Wind River Systems Inc.",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
@@ -1243,20 +1240,65 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "TIBCO issues only.",
+      "scope": "All Wind River branded products as found on <a href='https://windriver.com' target='_blank'>windriver.com</a> including vulnerabilities in natively developed or modified product incorporated components, and only product incorporated third-party components not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.tibco.com/services/support/advisories"
+          "url": "https://www.windriver.com/security/vulnerability-responses"
         }
       ],
-      "officialCnaID": "CNA-2017-0001",
+      "officialCnaID": "CNA-2024-0039",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.tibco.com/security/vulnerability-disclosure-policy"
+          "url": "https://www.windriver.com/psirt-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "Octopus",
+      "detailFile": "Octopus__CNA-2021-0017.json",
+      "organizationName": "Octopus Deploy",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 329,
+      "active_cna_count": 381,
+      "percentile": 13.9,
+      "total_cves": 27,
+      "recent_cves": 27,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 76.11,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 74.07,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All Octopus Deploy products, as well as Octopus Deploy maintained projects hosted on <a href='https://github.com/OctopusDeploy' target='_blank'>https://github.com/OctopusDeploy</a>.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.octopus.com/"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0017",
+      "country": "Australia",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://octopus.com/security/disclosure"
         }
       ]
     },
@@ -1269,9 +1311,9 @@
         "Open Source",
         "Vendor"
       ],
-      "rank": 329,
+      "rank": 330,
       "active_cna_count": 381,
-      "percentile": 13.9,
+      "percentile": 13.6,
       "total_cves": 60,
       "recent_cves": 60,
       "is_active": true,
@@ -1302,51 +1344,6 @@
           "label": "Policy",
           "language": "",
           "url": "https://vdp.open-xchange.com/"
-        }
-      ]
-    },
-    {
-      "shortName": "Octopus",
-      "detailFile": "Octopus__CNA-2021-0017.json",
-      "organizationName": "Octopus Deploy",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 330,
-      "active_cna_count": 381,
-      "percentile": 13.6,
-      "total_cves": 28,
-      "recent_cves": 28,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 75.71,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 71.43,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Octopus Deploy products, as well as Octopus Deploy maintained projects hosted on <a href='https://github.com/OctopusDeploy' target='_blank'>https://github.com/OctopusDeploy</a>.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://advisories.octopus.com/"
-        }
-      ],
-      "officialCnaID": "CNA-2021-0017",
-      "country": "Australia",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://octopus.com/security/disclosure"
         }
       ]
     },
@@ -1547,15 +1544,15 @@
       "rank": 335,
       "active_cna_count": 381,
       "percentile": 12.3,
-      "total_cves": 358,
-      "recent_cves": 358,
+      "total_cves": 353,
+      "recent_cves": 353,
       "is_active": true,
       "scores": {
-        "overall_average_score": 74.86,
+        "overall_average_score": 74.79,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 71.51,
-        "software_identification": 0.56,
-        "severity_and_impact": 93.85,
+        "root_cause_analysis": 71.1,
+        "software_identification": 0.57,
+        "severity_and_impact": 93.77,
         "patchinfo": 0.0
       },
       "trend": {
@@ -1813,16 +1810,16 @@
       "rank": 341,
       "active_cna_count": 381,
       "percentile": 10.8,
-      "total_cves": 374,
-      "recent_cves": 374,
+      "total_cves": 368,
+      "recent_cves": 368,
       "is_active": true,
       "scores": {
-        "overall_average_score": 71.43,
+        "overall_average_score": 71.51,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 99.73,
         "software_identification": 0.0,
         "severity_and_impact": 0.0,
-        "patchinfo": 64.71
+        "patchinfo": 65.49
       },
       "trend": {
         "direction": "steady",
@@ -1858,16 +1855,16 @@
       "rank": 342,
       "active_cna_count": 381,
       "percentile": 10.5,
-      "total_cves": 1454,
-      "recent_cves": 1454,
+      "total_cves": 1462,
+      "recent_cves": 1462,
       "is_active": true,
       "scores": {
-        "overall_average_score": 71.07,
+        "overall_average_score": 71.14,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 96.08,
+        "root_cause_analysis": 96.1,
         "software_identification": 0.48,
-        "severity_and_impact": 31.57,
-        "patchinfo": 18.78
+        "severity_and_impact": 31.81,
+        "patchinfo": 19.08
       },
       "trend": {
         "direction": "steady",
@@ -1994,15 +1991,15 @@
       "rank": 345,
       "active_cna_count": 381,
       "percentile": 9.7,
-      "total_cves": 21,
-      "recent_cves": 21,
+      "total_cves": 23,
+      "recent_cves": 23,
       "is_active": true,
       "scores": {
-        "overall_average_score": 68.57,
+        "overall_average_score": 68.26,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
         "software_identification": 0.0,
-        "severity_and_impact": 23.81,
+        "severity_and_impact": 21.74,
         "patchinfo": 0.0
       },
       "trend": {
