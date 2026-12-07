@@ -5,18 +5,18 @@
   "count": 50,
   "items": [
     {
-      "shortName": "STAR_Labs",
-      "detailFile": "STAR_Labs__CNA-2023-0010.json",
-      "organizationName": "STAR Labs SG Pte. Ltd.",
-      "cnaType": "Researcher",
+      "shortName": "illumos",
+      "detailFile": "illumos__CNA-2026-0046.json",
+      "organizationName": "The illumos project",
+      "cnaType": "Open Source",
       "cnaTypes": [
-        "Researcher"
+        "Open Source"
       ],
       "rank": 24,
       "active_cna_count": 380,
       "percentile": 93.9,
-      "total_cves": 1,
-      "recent_cves": 1,
+      "total_cves": 24,
+      "recent_cves": 24,
       "is_active": true,
       "scores": {
         "overall_average_score": 90.0,
@@ -31,27 +31,27 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities discovered by, or reported to, STAR Labs SG that are not in another CNA’s scope.",
+      "scope": "The illumos project’s <a href='https://code.illumos.org/plugins/gitiles/illumos-gate' target='_blank'>illumos-gate repository</a> and related downstream distributions such as <a href='https://openindiana.org' target='_blank'>OpenIndiana</a>, <a href='https://wiki.smartos.org' target='_blank'>SmartOS</a>, and <a href='https://omnios.org' target='_blank'>OmniOS</a>.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://starlabs.sg/advisories/"
+          "url": "https://illumos.org/docs/security/"
         }
       ],
-      "officialCnaID": "CNA-2023-0010",
-      "country": "Singapore",
+      "officialCnaID": "CNA-2026-0046",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://starlabs.sg/advisories/STAR%20Labs%20SG%20Pte.%20Ltd.%20Vulnerability%20Disclosure%20Policy.pdf"
+          "url": "https://illumos.org/docs/security/"
         }
       ]
     },
     {
-      "shortName": "CODRA",
-      "detailFile": "CODRA__CNA-2026-0007.json",
-      "organizationName": "CODRA",
+      "shortName": "fortinet",
+      "detailFile": "fortinet__CNA-2016-0010.json",
+      "organizationName": "Fortinet, Inc.",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
@@ -59,8 +59,8 @@
       "rank": 24,
       "active_cna_count": 380,
       "percentile": 93.9,
-      "total_cves": 1,
-      "recent_cves": 1,
+      "total_cves": 145,
+      "recent_cves": 145,
       "is_active": true,
       "scores": {
         "overall_average_score": 90.0,
@@ -75,64 +75,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "CODRA’s products and related services.",
+      "scope": "Fortinet issues only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://my.codra.net/en-gb/csirt"
+          "url": "https://www.fortiguard.com/psirt"
         }
       ],
-      "officialCnaID": "CNA-2026-0007",
-      "country": "France",
+      "officialCnaID": "CNA-2016-0010",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://my.codra.net/en-gb/messages/csirt-disclosure-policy"
-        }
-      ]
-    },
-    {
-      "shortName": "OMICRON",
-      "detailFile": "OMICRON__CNA-2026-0038.json",
-      "organizationName": "OMICRON electronics",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 24,
-      "active_cna_count": 380,
-      "percentile": 93.9,
-      "total_cves": 3,
-      "recent_cves": 3,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 90.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 100.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "OMICRON electronics issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.omicronenergy.com/security/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0038",
-      "country": "Austria",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.omicronenergy.com/security/"
+          "url": "https://www.fortiguard.com/psirt_policy"
         }
       ]
     },
@@ -144,9 +100,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 54,
+      "rank": 53,
       "active_cna_count": 380,
-      "percentile": 86.1,
+      "percentile": 86.3,
       "total_cves": 141,
       "recent_cves": 141,
       "is_active": true,
@@ -188,9 +144,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 55,
+      "rank": 54,
       "active_cna_count": 380,
-      "percentile": 85.8,
+      "percentile": 86.1,
       "total_cves": 81,
       "recent_cves": 81,
       "is_active": true,
@@ -233,9 +189,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 56,
+      "rank": 55,
       "active_cna_count": 380,
-      "percentile": 85.5,
+      "percentile": 85.8,
       "total_cves": 78,
       "recent_cves": 78,
       "is_active": true,
@@ -278,19 +234,19 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 57,
+      "rank": 56,
       "active_cna_count": 380,
-      "percentile": 85.3,
-      "total_cves": 288,
-      "recent_cves": 288,
+      "percentile": 85.5,
+      "total_cves": 293,
+      "recent_cves": 293,
       "is_active": true,
       "scores": {
-        "overall_average_score": 89.65,
+        "overall_average_score": 89.66,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
         "software_identification": 0.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 96.53
+        "patchinfo": 96.59
       },
       "trend": {
         "direction": "steady",
@@ -322,9 +278,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 58,
+      "rank": 57,
       "active_cna_count": 380,
-      "percentile": 85.0,
+      "percentile": 85.3,
       "total_cves": 80,
       "recent_cves": 80,
       "is_active": true,
@@ -367,18 +323,18 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 59,
+      "rank": 58,
       "active_cna_count": 380,
-      "percentile": 84.7,
-      "total_cves": 1324,
-      "recent_cves": 1324,
+      "percentile": 85.0,
+      "total_cves": 1327,
+      "recent_cves": 1327,
       "is_active": true,
       "scores": {
         "overall_average_score": 89.54,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 98.94,
-        "software_identification": 97.58,
-        "severity_and_impact": 99.24,
+        "software_identification": 97.59,
+        "severity_and_impact": 99.25,
         "patchinfo": 0.53
       },
       "trend": {
@@ -411,9 +367,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 60,
+      "rank": 59,
       "active_cna_count": 380,
-      "percentile": 84.5,
+      "percentile": 84.7,
       "total_cves": 18,
       "recent_cves": 18,
       "is_active": true,
@@ -455,9 +411,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 61,
+      "rank": 60,
       "active_cna_count": 380,
-      "percentile": 84.2,
+      "percentile": 84.5,
       "total_cves": 72,
       "recent_cves": 72,
       "is_active": true,
@@ -499,9 +455,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 62,
+      "rank": 61,
       "active_cna_count": 380,
-      "percentile": 83.9,
+      "percentile": 84.2,
       "total_cves": 50,
       "recent_cves": 50,
       "is_active": true,
@@ -543,9 +499,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 63,
+      "rank": 62,
       "active_cna_count": 380,
-      "percentile": 83.7,
+      "percentile": 83.9,
       "total_cves": 21,
       "recent_cves": 21,
       "is_active": true,
@@ -587,9 +543,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 63,
+      "rank": 62,
       "active_cna_count": 380,
-      "percentile": 83.7,
+      "percentile": 83.9,
       "total_cves": 21,
       "recent_cves": 21,
       "is_active": true,
@@ -632,9 +588,9 @@
         "Vendor",
         "Hosted Service"
       ],
-      "rank": 65,
+      "rank": 64,
       "active_cna_count": 380,
-      "percentile": 83.2,
+      "percentile": 83.4,
       "total_cves": 101,
       "recent_cves": 101,
       "is_active": true,
@@ -677,9 +633,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 66,
+      "rank": 65,
       "active_cna_count": 380,
-      "percentile": 82.9,
+      "percentile": 83.2,
       "total_cves": 10,
       "recent_cves": 10,
       "is_active": true,
@@ -723,9 +679,9 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 67,
+      "rank": 66,
       "active_cna_count": 380,
-      "percentile": 82.6,
+      "percentile": 82.9,
       "total_cves": 136,
       "recent_cves": 136,
       "is_active": true,
@@ -768,9 +724,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 68,
+      "rank": 67,
       "active_cna_count": 380,
-      "percentile": 82.4,
+      "percentile": 82.6,
       "total_cves": 9,
       "recent_cves": 9,
       "is_active": true,
@@ -815,9 +771,9 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 68,
+      "rank": 67,
       "active_cna_count": 380,
-      "percentile": 82.4,
+      "percentile": 82.6,
       "total_cves": 9,
       "recent_cves": 9,
       "is_active": true,
@@ -859,17 +815,17 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 70,
+      "rank": 69,
       "active_cna_count": 380,
-      "percentile": 81.8,
-      "total_cves": 25,
-      "recent_cves": 25,
+      "percentile": 82.1,
+      "total_cves": 26,
+      "recent_cves": 26,
       "is_active": true,
       "scores": {
-        "overall_average_score": 88.8,
+        "overall_average_score": 88.85,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 88.0,
+        "software_identification": 88.46,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
       },
@@ -904,9 +860,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 71,
+      "rank": 70,
       "active_cna_count": 380,
-      "percentile": 81.6,
+      "percentile": 81.8,
       "total_cves": 24,
       "recent_cves": 24,
       "is_active": true,
@@ -949,9 +905,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 72,
+      "rank": 71,
       "active_cna_count": 380,
-      "percentile": 81.3,
+      "percentile": 81.6,
       "total_cves": 46,
       "recent_cves": 46,
       "is_active": true,
@@ -1006,9 +962,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 73,
+      "rank": 72,
       "active_cna_count": 380,
-      "percentile": 81.1,
+      "percentile": 81.3,
       "total_cves": 51,
       "recent_cves": 51,
       "is_active": true,
@@ -1051,9 +1007,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 74,
+      "rank": 73,
       "active_cna_count": 380,
-      "percentile": 80.8,
+      "percentile": 81.1,
       "total_cves": 267,
       "recent_cves": 267,
       "is_active": true,
@@ -1106,9 +1062,9 @@
         "Open Source",
         "Hosted Service"
       ],
-      "rank": 75,
+      "rank": 74,
       "active_cna_count": 380,
-      "percentile": 80.5,
+      "percentile": 80.8,
       "total_cves": 3,
       "recent_cves": 3,
       "is_active": true,
@@ -1139,6 +1095,50 @@
           "label": "Policy",
           "language": "",
           "url": "https://trust.posit.co/resources?s=2raa92765jvn5uu7ei5pd&name=vulnerability-disclosure-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "ASUS",
+      "detailFile": "ASUS__CNA-2024-0064.json",
+      "organizationName": "ASUSTeK Computer Incorporation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 75,
+      "active_cna_count": 380,
+      "percentile": 80.5,
+      "total_cves": 102,
+      "recent_cves": 102,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 86.47,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 64.71,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "ASUS issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.asus.com/content/asus-product-security-advisory/"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0064",
+      "country": "Taiwan",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.asus.com/security-advisory/#vdp"
         }
       ]
     },
@@ -1341,50 +1341,6 @@
       ]
     },
     {
-      "shortName": "TYPO3",
-      "detailFile": "TYPO3__CNA-2025-0034.json",
-      "organizationName": "TYPO3 Association",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source"
-      ],
-      "rank": 80,
-      "active_cna_count": 380,
-      "percentile": 79.2,
-      "total_cves": 100,
-      "recent_cves": 100,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 86.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 30.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 30.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in TYPO3 open-source products only, including TYPO3 CMS core and 3rd party extensions for TYPO3, unless covered by the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://advisories.typo3.org/"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0034",
-      "country": "Switzerland",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://typo3.org/community/teams/security/security-in-typo3"
-        }
-      ]
-    },
-    {
       "shortName": "Canon_EMEA",
       "detailFile": "Canon_EMEA__CNA-2023-0061.json",
       "organizationName": "Canon EMEA",
@@ -1425,6 +1381,50 @@
           "label": "Policy",
           "language": "",
           "url": "https://www.canon-europe.com/psirt"
+        }
+      ]
+    },
+    {
+      "shortName": "TYPO3",
+      "detailFile": "TYPO3__CNA-2025-0034.json",
+      "organizationName": "TYPO3 Association",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 80,
+      "active_cna_count": 380,
+      "percentile": 79.2,
+      "total_cves": 100,
+      "recent_cves": 100,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 86.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 30.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 30.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in TYPO3 open-source products only, including TYPO3 CMS core and 3rd party extensions for TYPO3, unless covered by the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.typo3.org/"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0034",
+      "country": "Switzerland",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://typo3.org/community/teams/security/security-in-typo3"
         }
       ]
     },
@@ -1473,97 +1473,6 @@
       ]
     },
     {
-      "shortName": "chainguard",
-      "detailFile": "chainguard__CNA-2026-0068.json",
-      "organizationName": "Chainguard, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Hosted Service",
-        "Open Source",
-        "Researcher"
-      ],
-      "rank": 83,
-      "active_cna_count": 380,
-      "percentile": 78.4,
-      "total_cves": 10,
-      "recent_cves": 10,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 50.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Chainguard Containers/Libraries/VMs, tooling, and vulnerabilities introduced by our packaging or patching of Wolfi packages (upstream flaws in packaged software excluded).<br/><br/>Additionally, vulnerabilities in open source projects identified through the Athena coalition, where upstream has remediated without an assigned identifier, or where no maintainer is active, and no more specific CNA covers the project.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://images.chainguard.dev/security"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0068",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.chainguard.dev/legal/coordinated-vulnerability-handling-policy"
-        }
-      ]
-    },
-    {
-      "shortName": "Toreon",
-      "detailFile": "Toreon__CNA-2025-0031.json",
-      "organizationName": "Toreon",
-      "cnaType": "Researcher",
-      "cnaTypes": [
-        "Researcher"
-      ],
-      "rank": 83,
-      "active_cna_count": 380,
-      "percentile": 78.4,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 50.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities discovered by or reported to Toreon that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.toreon.com/news/"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0031",
-      "country": "Belgium",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.toreon.com/cna-disclosure-policy/"
-        }
-      ]
-    },
-    {
       "shortName": "Sophos",
       "detailFile": "Sophos__CNA-2021-0003.json",
       "organizationName": "Sophos Limited",
@@ -1608,47 +1517,145 @@
       ]
     },
     {
-      "shortName": "php",
-      "detailFile": "php__CNA-2018-0014.json",
-      "organizationName": "PHP Group",
-      "cnaType": "Vendor",
+      "shortName": "Bugcrowd",
+      "detailFile": "Bugcrowd__CNA-2022-0033.json",
+      "organizationName": "Bugcrowd Inc.",
+      "cnaType": "Bug Bounty Provider",
       "cnaTypes": [
+        "Bug Bounty Provider",
         "Vendor",
         "Open Source"
       ],
       "rank": 83,
       "active_cna_count": 380,
       "percentile": 78.4,
-      "total_cves": 34,
-      "recent_cves": 34,
+      "total_cves": 2,
+      "recent_cves": 2,
       "is_active": true,
       "scores": {
         "overall_average_score": 85.0,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
+        "software_identification": 0.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 0.0
+        "patchinfo": 50.0
       },
       "trend": {
         "direction": "steady",
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in PHP code (code in <a href='https://github.com/php/php-src' target='_blank'>https://github.com/php/php-src</a>) only.",
+      "scope": "Vulnerabilities discovered by researchers in collaboration with Bugcrowd, with approval of Bugcrowd’s clients, and not in the scope of another CNA.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.php.net/ChangeLog-8.php"
+          "language": "",
+          "url": "https://bugcrowd.com/crowdstream?filter=disclosures"
         }
       ],
-      "officialCnaID": "CNA-2018-0014",
+      "officialCnaID": "CNA-2022-0033",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://wiki.php.net/security"
+          "url": "https://bugcrowd.com/bugcrowd"
+        }
+      ]
+    },
+    {
+      "shortName": "WrenSecurity",
+      "detailFile": "WrenSecurity__CNA-2023-0067.json",
+      "organizationName": "Wren Security",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 83,
+      "active_cna_count": 380,
+      "percentile": 78.4,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 50.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Wren Security maintained software.",
+      "advisories": [
+        {
+          "label": "Wren:IDM Advisories",
+          "url": "https://github.com/WrenSecurity/wrenidm/security"
+        },
+        {
+          "label": "Wren:AM Advisories",
+          "url": "https://github.com/WrenSecurity/wrenam/security"
+        },
+        {
+          "label": "Wren:DS Advisories",
+          "url": "https://github.com/WrenSecurity/wrends/security"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0067",
+      "country": "Czech Republic",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://wrensecurity.org/community/disclosure.html"
+        }
+      ]
+    },
+    {
+      "shortName": "Toreon",
+      "detailFile": "Toreon__CNA-2025-0031.json",
+      "organizationName": "Toreon",
+      "cnaType": "Researcher",
+      "cnaTypes": [
+        "Researcher"
+      ],
+      "rank": 83,
+      "active_cna_count": 380,
+      "percentile": 78.4,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 50.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities discovered by or reported to Toreon that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.toreon.com/news/"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0031",
+      "country": "Belgium",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.toreon.com/cna-disclosure-policy/"
         }
       ]
     },
@@ -1743,149 +1750,6 @@
       ]
     },
     {
-      "shortName": "Pentraze",
-      "detailFile": "Pentraze__CNA-2024-0002.json",
-      "organizationName": "Pentraze Cybersecurity",
-      "cnaType": "Researcher",
-      "cnaTypes": [
-        "Researcher"
-      ],
-      "rank": 83,
-      "active_cna_count": 380,
-      "percentile": 78.4,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://pentraze.com/vulnerability-reports/"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0002",
-      "country": "Dominican Republic",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "WrenSecurity",
-      "detailFile": "WrenSecurity__CNA-2023-0067.json",
-      "organizationName": "Wren Security",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source"
-      ],
-      "rank": 83,
-      "active_cna_count": 380,
-      "percentile": 78.4,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 50.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Wren Security maintained software.",
-      "advisories": [
-        {
-          "label": "Wren:IDM Advisories",
-          "url": "https://github.com/WrenSecurity/wrenidm/security"
-        },
-        {
-          "label": "Wren:AM Advisories",
-          "url": "https://github.com/WrenSecurity/wrenam/security"
-        },
-        {
-          "label": "Wren:DS Advisories",
-          "url": "https://github.com/WrenSecurity/wrends/security"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0067",
-      "country": "Czech Republic",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://wrensecurity.org/community/disclosure.html"
-        }
-      ]
-    },
-    {
-      "shortName": "Bugcrowd",
-      "detailFile": "Bugcrowd__CNA-2022-0033.json",
-      "organizationName": "Bugcrowd Inc.",
-      "cnaType": "Bug Bounty Provider",
-      "cnaTypes": [
-        "Bug Bounty Provider",
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 83,
-      "active_cna_count": 380,
-      "percentile": 78.4,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 50.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities discovered by researchers in collaboration with Bugcrowd, with approval of Bugcrowd’s clients, and not in the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "language": "",
-          "url": "https://bugcrowd.com/crowdstream?filter=disclosures"
-        }
-      ],
-      "officialCnaID": "CNA-2022-0033",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://bugcrowd.com/bugcrowd"
-        }
-      ]
-    },
-    {
       "shortName": "forcepoint",
       "detailFile": "forcepoint__CNA-2017-0033.json",
       "organizationName": "Forcepoint",
@@ -1926,6 +1790,142 @@
           "label": "Policy",
           "language": "",
           "url": "https://www.forcepoint.com/company/innovation/product-security-report-issue"
+        }
+      ]
+    },
+    {
+      "shortName": "chainguard",
+      "detailFile": "chainguard__CNA-2026-0068.json",
+      "organizationName": "Chainguard, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Hosted Service",
+        "Open Source",
+        "Researcher"
+      ],
+      "rank": 83,
+      "active_cna_count": 380,
+      "percentile": 78.4,
+      "total_cves": 10,
+      "recent_cves": 10,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 50.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Chainguard Containers/Libraries/VMs, tooling, and vulnerabilities introduced by our packaging or patching of Wolfi packages (upstream flaws in packaged software excluded).<br/><br/>Additionally, vulnerabilities in open source projects identified through the Athena coalition, where upstream has remediated without an assigned identifier, or where no maintainer is active, and no more specific CNA covers the project.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://images.chainguard.dev/security"
+        }
+      ],
+      "officialCnaID": "CNA-2026-0068",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.chainguard.dev/legal/coordinated-vulnerability-handling-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "php",
+      "detailFile": "php__CNA-2018-0014.json",
+      "organizationName": "PHP Group",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 83,
+      "active_cna_count": 380,
+      "percentile": 78.4,
+      "total_cves": 34,
+      "recent_cves": 34,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in PHP code (code in <a href='https://github.com/php/php-src' target='_blank'>https://github.com/php/php-src</a>) only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.php.net/ChangeLog-8.php"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0014",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://wiki.php.net/security"
+        }
+      ]
+    },
+    {
+      "shortName": "Pentraze",
+      "detailFile": "Pentraze__CNA-2024-0002.json",
+      "organizationName": "Pentraze Cybersecurity",
+      "cnaType": "Researcher",
+      "cnaTypes": [
+        "Researcher"
+      ],
+      "rank": 83,
+      "active_cna_count": 380,
+      "percentile": 78.4,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://pentraze.com/vulnerability-reports/"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0002",
+      "country": "Dominican Republic",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
         }
       ]
     },
