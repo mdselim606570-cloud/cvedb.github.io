@@ -35,9 +35,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 68,
-  "active_cna_count": 388,
-  "percentile": 82.7,
+  "rank": 69,
+  "active_cna_count": 389,
+  "percentile": 82.5,
   "cna_scoring": [
     {
       "total_cves": 9,
@@ -60,6 +60,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-110390",
+      "assigningCna": "flexera",
+      "datePublished": "2026-11-05",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
     {
       "cveId": "CVE-2026-4027",
       "assigningCna": "flexera",
@@ -100,33 +113,20 @@
       }
     },
     {
+      "cveId": "CVE-2026-19572",
+      "assigningCna": "flexera",
+      "datePublished": "2026-10-07",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-135760",
-      "assigningCna": "flexera",
-      "datePublished": "2026-12-04",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-135759",
-      "assigningCna": "flexera",
-      "datePublished": "2026-12-04",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-135758",
       "assigningCna": "flexera",
       "datePublished": "2026-12-04",
       "totalCveScore": 90,
@@ -152,9 +152,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-19572",
+      "cveId": "CVE-2026-135758",
       "assigningCna": "flexera",
-      "datePublished": "2026-10-07",
+      "datePublished": "2026-12-04",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -165,16 +165,16 @@
       }
     },
     {
-      "cveId": "CVE-2026-110390",
+      "cveId": "CVE-2026-135759",
       "assigningCna": "flexera",
-      "datePublished": "2026-11-05",
+      "datePublished": "2026-12-04",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
+        "softwareIdentification": 10,
+        "patchinfo": 0
       }
     }
   ]
