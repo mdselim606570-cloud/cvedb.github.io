@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 100,
-  "active_cna_count": 388,
-  "percentile": 74.5,
+  "active_cna_count": 391,
+  "percentile": 74.7,
   "cna_scoring": [
     {
       "total_cves": 42,
@@ -60,6 +60,19 @@
   "recent_cves": [
     {
       "cveId": "CVE-2026-112767",
+      "assigningCna": "Silabs",
+      "datePublished": "2026-12-03",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-125286",
       "assigningCna": "Silabs",
       "datePublished": "2026-12-03",
       "totalCveScore": 80,
@@ -134,19 +147,6 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-125286",
-      "assigningCna": "Silabs",
-      "datePublished": "2026-12-03",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
       }
     },
     {

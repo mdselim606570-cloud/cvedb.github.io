@@ -39,9 +39,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 307,
-  "active_cna_count": 388,
-  "percentile": 21.1,
+  "rank": 310,
+  "active_cna_count": 391,
+  "percentile": 21.0,
   "cna_scoring": [
     {
       "total_cves": 36,
@@ -64,6 +64,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-125715",
+      "assigningCna": "samsung.tv_appliance",
+      "datePublished": "2026-11-10",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-49509",
       "assigningCna": "samsung.tv_appliance",
@@ -150,19 +163,6 @@
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-125715",
-      "assigningCna": "samsung.tv_appliance",
-      "datePublished": "2026-11-10",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
