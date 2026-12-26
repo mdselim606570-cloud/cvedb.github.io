@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "schneider",
-    "total_cves": 19,
-    "total_cves_scored": 19,
+    "total_cves": 14,
+    "total_cves_scored": 14,
     "organizationName": "Schneider Electric",
     "scope": "Products supported by Schneider Electric and its affiliates, including products branded Schneider Electric or any other brands owned or controlled by Schneider Electric (such as but not limited to APC, Eliwell, Proface, ProLeit, Lauritz Knudsen Electrical & Automation, etc.), excluding Aveva and RIB products.",
     "advisories": [
@@ -38,13 +38,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 135,
-  "active_cna_count": 394,
-  "percentile": 66.0,
+  "active_cna_count": 393,
+  "percentile": 65.9,
   "cna_scoring": [
     {
-      "total_cves": 19,
-      "total_cves_scored": 19,
-      "recent_cves_count": 19,
+      "total_cves": 14,
+      "total_cves_scored": 14,
+      "recent_cves_count": 14,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -63,9 +63,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-12927",
+      "cveId": "CVE-2026-13336",
       "assigningCna": "schneider",
-      "datePublished": "2026-07-29",
+      "datePublished": "2026-09-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -76,9 +76,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-0667",
+      "cveId": "CVE-2026-13337",
       "assigningCna": "schneider",
-      "datePublished": "2026-07-29",
+      "datePublished": "2026-09-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -89,9 +89,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-3869",
+      "cveId": "CVE-2026-13348",
       "assigningCna": "schneider",
-      "datePublished": "2026-09-11",
+      "datePublished": "2026-09-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -102,9 +102,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-119055",
+      "cveId": "CVE-2026-19233",
       "assigningCna": "schneider",
-      "datePublished": "2026-11-11",
+      "datePublished": "2026-09-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -128,9 +128,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-77120",
+      "cveId": "CVE-2026-119055",
       "assigningCna": "schneider",
-      "datePublished": "2026-09-09",
+      "datePublished": "2026-11-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132613",
+      "assigningCna": "schneider",
+      "datePublished": "2026-12-08",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -167,19 +180,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-132613",
-      "assigningCna": "schneider",
-      "datePublished": "2026-12-08",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-81861",
       "assigningCna": "schneider",
       "datePublished": "2026-09-11",
@@ -193,9 +193,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-9650",
+      "cveId": "CVE-2026-0667",
       "assigningCna": "schneider",
-      "datePublished": "2026-06-25",
+      "datePublished": "2026-07-29",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -206,100 +206,35 @@
       }
     },
     {
-      "cveId": "CVE-2026-9716",
-      "assigningCna": "schneider",
-      "datePublished": "2026-06-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9717",
-      "assigningCna": "schneider",
-      "datePublished": "2026-06-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9651",
-      "assigningCna": "schneider",
-      "datePublished": "2026-06-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9718",
-      "assigningCna": "schneider",
-      "datePublished": "2026-06-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13336",
-      "assigningCna": "schneider",
-      "datePublished": "2026-09-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13348",
-      "assigningCna": "schneider",
-      "datePublished": "2026-09-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13337",
-      "assigningCna": "schneider",
-      "datePublished": "2026-09-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-19233",
+      "cveId": "CVE-2026-77120",
       "assigningCna": "schneider",
       "datePublished": "2026-09-09",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-12927",
+      "assigningCna": "schneider",
+      "datePublished": "2026-07-29",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-3869",
+      "assigningCna": "schneider",
+      "datePublished": "2026-09-11",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
